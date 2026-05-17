@@ -1,0 +1,707 @@
+<!DOCTYPE html>
+<!--
+  ============================================================
+   AL-BUNYAN | Premium Construction & Real Estate Investment
+   Bilingual (Arabic / English) Corporate Website
+   Author: Crafted for Moneer
+   Stack : HTML5 + CSS3 + Vanilla JS (no frameworks)
+   Notes : Fully RTL-aware, responsive, accessible-friendly.
+  ============================================================
+-->
+<html lang="en" dir="ltr" data-lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#0a0a0a" />
+
+    <!-- SEO -->
+    <meta name="description" content="Al-Bunyan — A premium Saudi construction, infrastructure, and real estate investment company aligned with Vision 2030." />
+    <meta name="keywords" content="Construction, Infrastructure, Real Estate, Saudi Arabia, Vision 2030, Investment, Contracting" />
+    <meta name="author" content="Al-Bunyan Holding" />
+
+    <title data-en="Al-Bunyan | Premium Construction & Investment" data-ar="البنيان | للمقاولات والاستثمار العقاري">
+        Al-Bunyan | Premium Construction & Investment
+    </title>
+
+    <!-- Fonts: English (Inter / Playfair) + Arabic (Tajawal) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:wght@500;600;700;800&family=Tajawal:wght@300;400;500;700;800;900&display=swap" rel="stylesheet" />
+
+    <!-- Icons (Font Awesome via CDN, very lightweight subset) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+    <!-- ============================================================
+         LOADER / PAGE OPENING SCREEN
+         A luxurious fade-in opening for premium feel.
+    ============================================================ -->
+    <div class="preloader" id="preloader" aria-hidden="true">
+        <div class="preloader__logo">
+            <span class="preloader__mark">A</span>
+            <span class="preloader__name" data-en="AL-BUNYAN" data-ar="البنيان">AL-BUNYAN</span>
+        </div>
+        <div class="preloader__bar"><span></span></div>
+    </div>
+
+    <!-- ============================================================
+         TOP UTILITY BAR
+         Contact info + language switcher (above navbar).
+    ============================================================ -->
+    <div class="topbar">
+        <div class="container topbar__inner">
+            <div class="topbar__contact">
+                <a href="tel:+966570921284"><i class="fa-solid fa-phone"></i><span dir="ltr">+966 57 092 1284</span></a>
+                <a href="mailto:moneerahmedfottene@gmail.com"><i class="fa-solid fa-envelope"></i><span>moneerahmedfottene@gmail.com</span></a>
+            </div>
+            <div class="topbar__meta">
+                <span class="topbar__tag" data-en="Vision 2030 Partner" data-ar="شريك رؤية 2030">Vision 2030 Partner</span>
+                <button id="langSwitch" class="lang-switch" aria-label="Switch language">
+                    <i class="fa-solid fa-globe"></i>
+                    <span id="langLabel">العربية</span>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- ============================================================
+         STICKY NAVIGATION BAR
+         Glass nav with hamburger menu on mobile.
+    ============================================================ -->
+    <header class="navbar" id="navbar">
+        <div class="container navbar__inner">
+            <a href="#home" class="brand">
+                <span class="brand__mark">A</span>
+                <span class="brand__text">
+                    <strong data-en="AL-BUNYAN" data-ar="البنيان">AL-BUNYAN</strong>
+                    <small data-en="Construction & Investment" data-ar="للمقاولات والاستثمار">Construction & Investment</small>
+                </span>
+            </a>
+
+            <nav class="nav" id="nav">
+                <a href="#home" data-en="Home" data-ar="الرئيسية">Home</a>
+                <a href="#services" data-en="Services" data-ar="خدماتنا">Services</a>
+                <a href="#projects" data-en="Projects" data-ar="المشاريع">Projects</a>
+                <a href="#about" data-en="About" data-ar="عن الشركة">About</a>
+                <a href="#partners" data-en="Partners" data-ar="شركاؤنا">Partners</a>
+                <a href="#testimonials" data-en="Testimonials" data-ar="آراء العملاء">Testimonials</a>
+                <a href="#contact" class="nav__cta" data-en="Get a Quote" data-ar="طلب عرض سعر">Get a Quote</a>
+            </nav>
+
+            <button class="hamburger" id="hamburger" aria-label="Menu" aria-expanded="false">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- ============================================================
+         HERO SECTION
+         Large premium hero with overlay, headline & CTAs.
+    ============================================================ -->
+    <section class="hero" id="home">
+        <div class="hero__bg" aria-hidden="true"></div>
+        <div class="hero__overlay" aria-hidden="true"></div>
+
+        <div class="container hero__inner">
+            <span class="hero__eyebrow reveal" data-en="Building the Future of the Kingdom" data-ar="نبني مستقبل المملكة">Building the Future of the Kingdom</span>
+
+            <h1 class="hero__title reveal" data-delay="100"
+                data-en="Engineering Excellence.<br>Lasting Legacy."
+                data-ar="هندسة الإتقان.<br>إرثٌ يبقى للأجيال.">
+                Engineering Excellence.<br>Lasting Legacy.
+            </h1>
+
+            <p class="hero__lead reveal" data-delay="200"
+               data-en="We design, build and invest in landmark projects that shape the skyline of Saudi Arabia — from infrastructure giants to luxury developments aligned with Vision 2030."
+               data-ar="نُصمّم وننفّذ ونستثمر في مشاريع استثنائية تُعيد تشكيل أفق المملكة العربية السعودية — من البنية التحتية الكبرى إلى التطوير العقاري الفاخر، انسجامًا مع رؤية 2030.">
+            </p>
+
+            <div class="hero__actions reveal" data-delay="300">
+                <a href="#projects" class="btn btn--gold" data-en="Explore Projects" data-ar="استكشف مشاريعنا">Explore Projects</a>
+                <a href="#contact" class="btn btn--ghost" data-en="Request a Quote" data-ar="اطلب عرض سعر">Request a Quote</a>
+            </div>
+
+            <!-- Hero quick stats -->
+            <div class="hero__stats reveal" data-delay="400">
+                <div class="hero__stat">
+                    <strong>20+</strong>
+                    <span data-en="Years of Excellence" data-ar="عامًا من الإتقان">Years of Excellence</span>
+                </div>
+                <div class="hero__stat">
+                    <strong>150+</strong>
+                    <span data-en="Delivered Projects" data-ar="مشروع مُنجز">Delivered Projects</span>
+                </div>
+                <div class="hero__stat">
+                    <strong>13</strong>
+                    <span data-en="Regions Served" data-ar="منطقة نخدمها">Regions Served</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Scroll cue -->
+        <a href="#services" class="hero__scroll" aria-label="Scroll down">
+            <span></span>
+        </a>
+    </section>
+
+    <!-- ============================================================
+         SERVICES SECTION
+         Premium service cards with hover effects.
+    ============================================================ -->
+    <section class="section services" id="services">
+        <div class="container">
+            <div class="section__head reveal">
+                <span class="section__eyebrow" data-en="Our Services" data-ar="خدماتنا">Our Services</span>
+                <h2 class="section__title"
+                    data-en="Integrated Solutions for an Ambitious Kingdom"
+                    data-ar="حلولٌ متكاملة لمملكةٍ طموحة">
+                    Integrated Solutions for an Ambitious Kingdom
+                </h2>
+                <p class="section__sub"
+                   data-en="From concept to delivery, we cover the full lifecycle of construction, infrastructure and real estate investment."
+                   data-ar="من الفكرة إلى التسليم، نُغطّي دورة الحياة الكاملة للمقاولات والبنية التحتية والاستثمار العقاري.">
+                </p>
+            </div>
+
+            <div class="services__grid">
+                <!-- Card 1 -->
+                <article class="service-card reveal">
+                    <div class="service-card__icon"><i class="fa-solid fa-helmet-safety"></i></div>
+                    <h3 data-en="General Contracting" data-ar="المقاولات العامة">General Contracting</h3>
+                    <p data-en="Turnkey construction of commercial, residential and government facilities with absolute quality control."
+                       data-ar="تنفيذ شامل للمنشآت التجارية والسكنية والحكومية بمعايير جودة لا تقبل المساومة.">
+                    </p>
+                    <span class="service-card__more" data-en="Learn more" data-ar="اعرف المزيد">Learn more →</span>
+                </article>
+
+                <!-- Card 2 -->
+                <article class="service-card reveal" data-delay="100">
+                    <div class="service-card__icon"><i class="fa-solid fa-road"></i></div>
+                    <h3 data-en="Infrastructure" data-ar="البنية التحتية">Infrastructure</h3>
+                    <p data-en="Roads, bridges, utilities and large-scale civil works that connect cities and power growth."
+                       data-ar="طرق وجسور وخدمات ومشاريع مدنية كبرى تربط المدن وتدعم النمو.">
+                    </p>
+                    <span class="service-card__more" data-en="Learn more" data-ar="اعرف المزيد">Learn more →</span>
+                </article>
+
+                <!-- Card 3 -->
+                <article class="service-card reveal" data-delay="200">
+                    <div class="service-card__icon"><i class="fa-solid fa-building"></i></div>
+                    <h3 data-en="Real Estate Development" data-ar="التطوير العقاري">Real Estate Development</h3>
+                    <p data-en="Master-planned communities and premium residential & commercial towers tailored for high-value investment."
+                       data-ar="مجمعات سكنية متكاملة وأبراج تجارية فاخرة مصممة لاستثمارات عالية القيمة.">
+                    </p>
+                    <span class="service-card__more" data-en="Learn more" data-ar="اعرف المزيد">Learn more →</span>
+                </article>
+
+                <!-- Card 4 -->
+                <article class="service-card reveal" data-delay="300">
+                    <div class="service-card__icon"><i class="fa-solid fa-diagram-project"></i></div>
+                    <h3 data-en="Project Management" data-ar="إدارة المشاريع">Project Management</h3>
+                    <p data-en="End-to-end PMO services driven by global best practices, ensuring delivery on scope, time and budget."
+                       data-ar="إدارة مشاريع متكاملة وفق أفضل الممارسات العالمية، لضمان التسليم في النطاق والوقت والميزانية.">
+                    </p>
+                    <span class="service-card__more" data-en="Learn more" data-ar="اعرف المزيد">Learn more →</span>
+                </article>
+
+                <!-- Card 5 -->
+                <article class="service-card reveal" data-delay="400">
+                    <div class="service-card__icon"><i class="fa-solid fa-screwdriver-wrench"></i></div>
+                    <h3 data-en="Maintenance & Operations" data-ar="الصيانة والتشغيل">Maintenance & Operations</h3>
+                    <p data-en="Facility management, preventive maintenance and operations services that protect asset value."
+                       data-ar="إدارة مرافق وصيانة وقائية وخدمات تشغيلية تحافظ على قيمة الأصول وعمرها الافتراضي.">
+                    </p>
+                    <span class="service-card__more" data-en="Learn more" data-ar="اعرف المزيد">Learn more →</span>
+                </article>
+
+                <!-- Card 6 -->
+                <article class="service-card reveal" data-delay="500">
+                    <div class="service-card__icon"><i class="fa-solid fa-warehouse"></i></div>
+                    <h3 data-en="Warehouses & Hangars" data-ar="المستودعات والحظائر">Warehouses & Hangars</h3>
+                    <p data-en="Industrial steel structures, logistics hubs and aviation hangars engineered for performance and durability."
+                       data-ar="منشآت معدنية صناعية ومراكز لوجستية وحظائر طيران مصممة للأداء العالي والمتانة.">
+                    </p>
+                    <span class="service-card__more" data-en="Learn more" data-ar="اعرف المزيد">Learn more →</span>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================================
+         PROJECTS SECTION
+         Filterable gallery with zoom & hover overlay.
+    ============================================================ -->
+    <section class="section projects" id="projects">
+        <div class="container">
+            <div class="section__head reveal">
+                <span class="section__eyebrow" data-en="Selected Projects" data-ar="مشاريع مختارة">Selected Projects</span>
+                <h2 class="section__title"
+                    data-en="A Portfolio That Speaks for Itself"
+                    data-ar="معرضٌ من الإنجازات يتحدث عن نفسه">
+                    A Portfolio That Speaks for Itself
+                </h2>
+                <p class="section__sub"
+                   data-en="A glimpse of the landmarks we've shaped across the Kingdom."
+                   data-ar="لمحةٌ من المعالم التي شكّلناها في أرجاء المملكة.">
+                </p>
+            </div>
+
+            <!-- Filters -->
+            <div class="projects__filters reveal">
+                <button class="filter is-active" data-filter="all" data-en="All" data-ar="الكل">All</button>
+                <button class="filter" data-filter="commercial" data-en="Commercial" data-ar="تجاري">Commercial</button>
+                <button class="filter" data-filter="residential" data-en="Residential" data-ar="سكني">Residential</button>
+                <button class="filter" data-filter="infrastructure" data-en="Infrastructure" data-ar="بنية تحتية">Infrastructure</button>
+                <button class="filter" data-filter="industrial" data-en="Industrial" data-ar="صناعي">Industrial</button>
+            </div>
+
+            <!-- Grid -->
+            <div class="projects__grid">
+                <article class="project reveal" data-cat="commercial">
+                    <img loading="lazy" src="https://images.unsplash.com/photo-1486325212027-8081e485255e?auto=format&fit=crop&w=1200&q=80" alt="Riyadh Business Tower" />
+                    <div class="project__overlay">
+                        <span class="project__tag" data-en="Commercial" data-ar="تجاري">Commercial</span>
+                        <h3 data-en="Riyadh Business Tower" data-ar="برج الرياض للأعمال">Riyadh Business Tower</h3>
+                        <p data-en="42-floor mixed-use landmark in the heart of KAFD."
+                           data-ar="معلم متعدد الاستخدامات بـ 42 طابقًا في قلب المركز المالي.">
+                        </p>
+                    </div>
+                </article>
+
+                <article class="project reveal" data-cat="residential" data-delay="100">
+                    <img loading="lazy" src="https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?auto=format&fit=crop&w=1200&q=80" alt="Jeddah Luxury Residence" />
+                    <div class="project__overlay">
+                        <span class="project__tag" data-en="Residential" data-ar="سكني">Residential</span>
+                        <h3 data-en="Jeddah Luxury Residences" data-ar="مساكن جدة الفاخرة">Jeddah Luxury Residences</h3>
+                        <p data-en="A boutique residential community overlooking the Red Sea."
+                           data-ar="مجتمع سكني فاخر يطل على البحر الأحمر.">
+                        </p>
+                    </div>
+                </article>
+
+                <article class="project reveal" data-cat="infrastructure" data-delay="200">
+                    <img loading="lazy" src="https://images.unsplash.com/photo-1473042904451-00171c69419d?auto=format&fit=crop&w=1200&q=80" alt="Eastern Province Highway" />
+                    <div class="project__overlay">
+                        <span class="project__tag" data-en="Infrastructure" data-ar="بنية تحتية">Infrastructure</span>
+                        <h3 data-en="Eastern Province Highway" data-ar="طريق المنطقة الشرقية السريع">Eastern Province Highway</h3>
+                        <p data-en="120 km of high-grade expressway connecting major industrial cities."
+                           data-ar="طريق سريع عالي الجودة بطول 120 كم يربط المدن الصناعية الكبرى.">
+                        </p>
+                    </div>
+                </article>
+
+                <article class="project reveal" data-cat="industrial">
+                    <img loading="lazy" src="https://images.unsplash.com/photo-1565793298595-6a879b1d9492?auto=format&fit=crop&w=1200&q=80" alt="Dammam Logistics Hub" />
+                    <div class="project__overlay">
+                        <span class="project__tag" data-en="Industrial" data-ar="صناعي">Industrial</span>
+                        <h3 data-en="Dammam Logistics Hub" data-ar="مركز الدمام اللوجستي">Dammam Logistics Hub</h3>
+                        <p data-en="180,000 sqm logistics & warehousing complex with smart automation."
+                           data-ar="مجمع لوجستي ومستودعات بمساحة 180,000 م² وأتمتة ذكية.">
+                        </p>
+                    </div>
+                </article>
+
+                <article class="project reveal" data-cat="commercial" data-delay="100">
+                    <img loading="lazy" src="https://images.unsplash.com/photo-1494522855154-9297ac14b55f?auto=format&fit=crop&w=1200&q=80" alt="King Abdullah Financial Plaza" />
+                    <div class="project__overlay">
+                        <span class="project__tag" data-en="Commercial" data-ar="تجاري">Commercial</span>
+                        <h3 data-en="King Abdullah Financial Plaza" data-ar="بلازا الملك عبدالله المالية">King Abdullah Financial Plaza</h3>
+                        <p data-en="Iconic financial complex with premium retail and class A offices."
+                           data-ar="مجمع مالي مميز يضم مساحات تجارية ومكاتب من الفئة A.">
+                        </p>
+                    </div>
+                </article>
+
+                <article class="project reveal" data-cat="residential" data-delay="200">
+                    <img loading="lazy" src="https://images.unsplash.com/photo-1572120360610-d971b9d7767c?auto=format&fit=crop&w=1200&q=80" alt="Al Khobar Skyline Villas" />
+                    <div class="project__overlay">
+                        <span class="project__tag" data-en="Residential" data-ar="سكني">Residential</span>
+                        <h3 data-en="Al Khobar Skyline Villas" data-ar="فلل الخبر سكاي لاين">Al Khobar Skyline Villas</h3>
+                        <p data-en="A gated community of 86 villas with private amenities."
+                           data-ar="مجمع مغلق يضم 86 فيلا فاخرة بخدمات خاصة.">
+                        </p>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================================
+         ACHIEVEMENTS / COUNTERS SECTION
+         Animated counters triggered when in view.
+    ============================================================ -->
+    <section class="section counters" id="achievements">
+        <div class="counters__bg" aria-hidden="true"></div>
+        <div class="container">
+            <div class="counters__grid">
+                <div class="counter reveal">
+                    <i class="fa-solid fa-building-circle-check"></i>
+                    <strong class="counter__num" data-target="150">0</strong>
+                    <span data-en="Projects Delivered" data-ar="مشروع مُنجز">Projects Delivered</span>
+                </div>
+                <div class="counter reveal" data-delay="100">
+                    <i class="fa-solid fa-medal"></i>
+                    <strong class="counter__num" data-target="20">0</strong>
+                    <span data-en="Years of Experience" data-ar="عامًا من الخبرة">Years of Experience</span>
+                </div>
+                <div class="counter reveal" data-delay="200">
+                    <i class="fa-solid fa-people-group"></i>
+                    <strong class="counter__num" data-target="300">0</strong>
+                    <span data-en="Skilled Employees" data-ar="موظف ماهر">Skilled Employees</span>
+                </div>
+                <div class="counter reveal" data-delay="300">
+                    <i class="fa-solid fa-handshake"></i>
+                    <strong class="counter__num" data-target="95">0</strong>
+                    <span data-en="Satisfied Clients" data-ar="عميل راضٍ">Satisfied Clients</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================================
+         ABOUT SECTION
+         Vision, Mission, Quality, Safety, Vision 2030.
+    ============================================================ -->
+    <section class="section about" id="about">
+        <div class="container about__inner">
+            <div class="about__media reveal">
+                <img loading="lazy" src="https://images.unsplash.com/photo-1581094794329-c8112a89af12?auto=format&fit=crop&w=1400&q=80" alt="Engineers reviewing plans on site" />
+                <div class="about__badge">
+                    <strong>2030</strong>
+                    <span data-en="Aligned with the Saudi Vision" data-ar="منسجمون مع رؤية المملكة">Aligned with the Saudi Vision</span>
+                </div>
+            </div>
+
+            <div class="about__content">
+                <span class="section__eyebrow reveal" data-en="About Al-Bunyan" data-ar="عن البنيان">About Al-Bunyan</span>
+                <h2 class="section__title reveal"
+                    data-en="A Saudi Leader in Construction & Investment"
+                    data-ar="ريادة سعودية في المقاولات والاستثمار">
+                    A Saudi Leader in Construction & Investment
+                </h2>
+                <p class="section__sub reveal"
+                   data-en="For over two decades, we have engineered trust into every concrete pour, every steel beam, and every handover."
+                   data-ar="منذ أكثر من عقدين، نُهندس الثقة في كل صبّة خرسانية، وكل عمود فولاذي، وكل عملية تسليم.">
+                </p>
+
+                <div class="about__pillars">
+                    <div class="pillar reveal">
+                        <i class="fa-solid fa-eye"></i>
+                        <h4 data-en="Our Vision" data-ar="رؤيتنا">Our Vision</h4>
+                        <p data-en="To be the most trusted name in Gulf construction & investment by 2030."
+                           data-ar="أن نكون الاسم الأكثر ثقة في قطاع المقاولات والاستثمار الخليجي بحلول 2030.">
+                        </p>
+                    </div>
+                    <div class="pillar reveal" data-delay="100">
+                        <i class="fa-solid fa-bullseye"></i>
+                        <h4 data-en="Our Mission" data-ar="مهمتنا">Our Mission</h4>
+                        <p data-en="Deliver iconic projects with uncompromising quality, safety and sustainability."
+                           data-ar="تنفيذ مشاريع مميزة بجودة وسلامة واستدامة لا تقبل المساومة.">
+                        </p>
+                    </div>
+                    <div class="pillar reveal" data-delay="200">
+                        <i class="fa-solid fa-shield-halved"></i>
+                        <h4 data-en="Safety First" data-ar="السلامة أولًا">Safety First</h4>
+                        <p data-en="ISO-aligned HSE practices with zero-incident project culture."
+                           data-ar="ممارسات صحة وسلامة وبيئة وفق ISO وثقافة مشاريع بدون حوادث.">
+                        </p>
+                    </div>
+                    <div class="pillar reveal" data-delay="300">
+                        <i class="fa-solid fa-award"></i>
+                        <h4 data-en="Quality Commitment" data-ar="التزام الجودة">Quality Commitment</h4>
+                        <p data-en="A relentless pursuit of craftsmanship in every detail we deliver."
+                           data-ar="سعي دؤوب نحو الإتقان في كل تفصيلة نُسلّمها.">
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Timeline -->
+                <div class="timeline reveal">
+                    <div class="timeline__item">
+                        <span>2004</span>
+                        <p data-en="Founded in Riyadh" data-ar="التأسيس في الرياض">Founded in Riyadh</p>
+                    </div>
+                    <div class="timeline__item">
+                        <span>2012</span>
+                        <p data-en="Expanded to infrastructure" data-ar="التوسع في البنية التحتية">Expanded to infrastructure</p>
+                    </div>
+                    <div class="timeline__item">
+                        <span>2018</span>
+                        <p data-en="Launched investment arm" data-ar="إطلاق الذراع الاستثمارية">Launched investment arm</p>
+                    </div>
+                    <div class="timeline__item">
+                        <span>2026</span>
+                        <p data-en="Powering Vision 2030" data-ar="ندعم رؤية 2030">Powering Vision 2030</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================================
+         PARTNERS / CLIENTS SECTION
+         Auto-scrolling marquee of partner logos.
+    ============================================================ -->
+    <section class="section partners" id="partners">
+        <div class="container">
+            <div class="section__head reveal">
+                <span class="section__eyebrow" data-en="Our Partners" data-ar="شركاؤنا">Our Partners</span>
+                <h2 class="section__title"
+                    data-en="Trusted by Industry Leaders"
+                    data-ar="موضع ثقة كبار رواد الصناعة">
+                    Trusted by Industry Leaders
+                </h2>
+            </div>
+
+            <div class="marquee reveal">
+                <div class="marquee__track">
+                    <!-- duplicated for seamless loop -->
+                    <div class="logo-card">ARAMCO</div>
+                    <div class="logo-card">SABIC</div>
+                    <div class="logo-card">NEOM</div>
+                    <div class="logo-card">ROSHN</div>
+                    <div class="logo-card">RED SEA</div>
+                    <div class="logo-card">DIRIYAH</div>
+                    <div class="logo-card">PIF</div>
+                    <div class="logo-card">STC</div>
+                    <div class="logo-card">ARAMCO</div>
+                    <div class="logo-card">SABIC</div>
+                    <div class="logo-card">NEOM</div>
+                    <div class="logo-card">ROSHN</div>
+                    <div class="logo-card">RED SEA</div>
+                    <div class="logo-card">DIRIYAH</div>
+                    <div class="logo-card">PIF</div>
+                    <div class="logo-card">STC</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================================
+         TESTIMONIALS SECTION
+         Glassmorphism cards with slider transitions.
+    ============================================================ -->
+    <section class="section testimonials" id="testimonials">
+        <div class="testimonials__bg" aria-hidden="true"></div>
+        <div class="container">
+            <div class="section__head reveal">
+                <span class="section__eyebrow section__eyebrow--light" data-en="Testimonials" data-ar="آراء عملائنا">Testimonials</span>
+                <h2 class="section__title section__title--light"
+                    data-en="Voices of Our Esteemed Clients"
+                    data-ar="بأصوات عملائنا الكرام">
+                    Voices of Our Esteemed Clients
+                </h2>
+            </div>
+
+            <div class="slider" id="testiSlider">
+                <div class="slider__track">
+                    <div class="testi glass">
+                        <i class="fa-solid fa-quote-right testi__quote"></i>
+                        <p data-en="Al-Bunyan delivered our tower three months ahead of schedule with impeccable finishing. A true partner."
+                           data-ar="سلّمت البنيان برجنا قبل الموعد بثلاثة أشهر بإنهاء استثنائي. شريك حقيقي.">
+                        </p>
+                        <div class="testi__person">
+                            <div class="testi__avatar">FA</div>
+                            <div>
+                                <strong data-en="Fahad Al-Otaibi" data-ar="فهد العتيبي">Fahad Al-Otaibi</strong>
+                                <span data-en="CEO, Riyadh Holdings" data-ar="الرئيس التنفيذي، الرياض القابضة">CEO, Riyadh Holdings</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="testi glass">
+                        <i class="fa-solid fa-quote-right testi__quote"></i>
+                        <p data-en="Their PMO standards are on par with global firms. We trust them with our most critical assets."
+                           data-ar="معاييرهم في إدارة المشاريع توازي كبرى الشركات العالمية. نأتمنهم على أهم أصولنا.">
+                        </p>
+                        <div class="testi__person">
+                            <div class="testi__avatar">SM</div>
+                            <div>
+                                <strong data-en="Sarah Al-Mutairi" data-ar="سارة المطيري">Sarah Al-Mutairi</strong>
+                                <span data-en="Director, Vision Real Estate" data-ar="المدير العام، فيجن العقارية">Director, Vision Real Estate</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="testi glass">
+                        <i class="fa-solid fa-quote-right testi__quote"></i>
+                        <p data-en="From day one, safety culture and quality were uncompromising. Outstanding contractor."
+                           data-ar="منذ اليوم الأول، كانت ثقافة السلامة والجودة لا تقبل المساومة. مقاول استثنائي.">
+                        </p>
+                        <div class="testi__person">
+                            <div class="testi__avatar">KH</div>
+                            <div>
+                                <strong data-en="Khalid Al-Harbi" data-ar="خالد الحربي">Khalid Al-Harbi</strong>
+                                <span data-en="VP Operations, Eastern Group" data-ar="نائب رئيس العمليات، المجموعة الشرقية">VP Operations, Eastern Group</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="slider__dots" id="testiDots"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================================
+         QUOTE REQUEST SECTION
+         Form (frontend only, no backend submission).
+    ============================================================ -->
+    <section class="section contact" id="contact">
+        <div class="container contact__inner">
+            <div class="contact__info reveal">
+                <span class="section__eyebrow" data-en="Get a Quote" data-ar="اطلب عرض سعر">Get a Quote</span>
+                <h2 class="section__title"
+                    data-en="Let's Build Something Iconic"
+                    data-ar="لنبنِ معًا شيئًا استثنائيًا">
+                    Let's Build Something Iconic
+                </h2>
+                <p class="section__sub"
+                   data-en="Tell us about your project. Our experts will reach out within 24 hours with a tailored proposal."
+                   data-ar="حدّثنا عن مشروعك. سيتواصل معك فريق الخبراء خلال 24 ساعة بعرض مخصص.">
+                </p>
+
+                <ul class="contact__list">
+                    <li><i class="fa-solid fa-phone"></i><a href="tel:+966570921284" dir="ltr">+966 57 092 1284</a></li>
+                    <li><i class="fa-solid fa-envelope"></i><a href="mailto:moneerahmedfottene@gmail.com">moneerahmedfottene@gmail.com</a></li>
+                    <li><i class="fa-solid fa-location-dot"></i><span data-en="King Fahd Road, Riyadh, KSA" data-ar="طريق الملك فهد، الرياض، المملكة العربية السعودية">King Fahd Road, Riyadh, KSA</span></li>
+                    <li><i class="fa-solid fa-clock"></i><span data-en="Sun – Thu · 8:00 AM – 6:00 PM" data-ar="الأحد – الخميس · 8:00 ص – 6:00 م">Sun – Thu · 8:00 AM – 6:00 PM</span></li>
+                </ul>
+            </div>
+
+            <form class="contact__form glass reveal" id="quoteForm" novalidate>
+                <div class="field">
+                    <label for="fullName" data-en="Full Name" data-ar="الاسم الكامل">Full Name</label>
+                    <input type="text" id="fullName" name="fullName" required
+                           data-ph-en="Your full name" data-ph-ar="اسمك الكامل" placeholder="Your full name" />
+                </div>
+                <div class="field">
+                    <label for="phone" data-en="Phone Number" data-ar="رقم الجوال">Phone Number</label>
+                    <input type="tel" id="phone" name="phone" required dir="ltr"
+                           data-ph-en="+966 5X XXX XXXX" data-ph-ar="+966 5X XXX XXXX" placeholder="+966 5X XXX XXXX" />
+                </div>
+                <div class="field">
+                    <label for="ptype" data-en="Project Type" data-ar="نوع المشروع">Project Type</label>
+                    <select id="ptype" name="ptype" required>
+                        <option value="" data-en="Select project type" data-ar="اختر نوع المشروع">Select project type</option>
+                        <option data-en="General Contracting" data-ar="مقاولات عامة">General Contracting</option>
+                        <option data-en="Infrastructure" data-ar="بنية تحتية">Infrastructure</option>
+                        <option data-en="Real Estate Development" data-ar="تطوير عقاري">Real Estate Development</option>
+                        <option data-en="Project Management" data-ar="إدارة مشاريع">Project Management</option>
+                        <option data-en="Maintenance & Operations" data-ar="صيانة وتشغيل">Maintenance & Operations</option>
+                        <option data-en="Warehouses & Hangars" data-ar="مستودعات وحظائر">Warehouses & Hangars</option>
+                    </select>
+                </div>
+                <div class="field">
+                    <label for="city" data-en="City" data-ar="المدينة">City</label>
+                    <input type="text" id="city" name="city" required
+                           data-ph-en="e.g. Riyadh" data-ph-ar="مثلًا: الرياض" placeholder="e.g. Riyadh" />
+                </div>
+                <div class="field field--full">
+                    <label for="details" data-en="Project Details" data-ar="تفاصيل المشروع">Project Details</label>
+                    <textarea id="details" name="details" rows="5" required
+                              data-ph-en="Tell us about scope, location, timeline…"
+                              data-ph-ar="حدّثنا عن النطاق والموقع والجدول الزمني…"
+                              placeholder="Tell us about scope, location, timeline…"></textarea>
+                </div>
+                <div class="field field--full form__submit">
+                    <button type="submit" class="btn btn--gold" data-en="Send Request" data-ar="إرسال الطلب">Send Request</button>
+                    <p class="form__msg" id="formMsg" aria-live="polite"></p>
+                </div>
+            </form>
+        </div>
+    </section>
+
+    <!-- ============================================================
+         FOOTER
+         Newsletter, navigation, contact, social, map, copyright.
+    ============================================================ -->
+    <footer class="footer" id="footer">
+        <div class="container footer__top">
+            <div class="footer__col footer__brand">
+                <a href="#home" class="brand brand--light">
+                    <span class="brand__mark">A</span>
+                    <span class="brand__text">
+                        <strong data-en="AL-BUNYAN" data-ar="البنيان">AL-BUNYAN</strong>
+                        <small data-en="Construction & Investment" data-ar="للمقاولات والاستثمار">Construction & Investment</small>
+                    </span>
+                </a>
+                <p data-en="A premium Saudi construction and investment company delivering excellence across the Kingdom."
+                   data-ar="شركة سعودية رائدة في المقاولات والاستثمار، نقدّم التميّز في مختلف مناطق المملكة.">
+                </p>
+                <div class="socials">
+                    <a href="#" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+                    <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+                </div>
+            </div>
+
+            <div class="footer__col">
+                <h4 data-en="Quick Links" data-ar="روابط سريعة">Quick Links</h4>
+                <ul>
+                    <li><a href="#home" data-en="Home" data-ar="الرئيسية">Home</a></li>
+                    <li><a href="#services" data-en="Services" data-ar="خدماتنا">Services</a></li>
+                    <li><a href="#projects" data-en="Projects" data-ar="المشاريع">Projects</a></li>
+                    <li><a href="#about" data-en="About" data-ar="عن الشركة">About</a></li>
+                    <li><a href="#contact" data-en="Contact" data-ar="تواصل">Contact</a></li>
+                </ul>
+            </div>
+
+            <div class="footer__col">
+                <h4 data-en="Contact" data-ar="تواصل">Contact</h4>
+                <ul class="footer__contact">
+                    <li><i class="fa-solid fa-phone"></i><a href="tel:+966570921284" dir="ltr">+966 57 092 1284</a></li>
+                    <li><i class="fa-solid fa-envelope"></i><a href="mailto:moneerahmedfottene@gmail.com">moneerahmedfottene@gmail.com</a></li>
+                    <li><i class="fa-solid fa-location-dot"></i><span data-en="King Fahd Road, Riyadh, KSA" data-ar="طريق الملك فهد، الرياض، المملكة العربية السعودية">King Fahd Road, Riyadh, KSA</span></li>
+                </ul>
+            </div>
+
+            <div class="footer__col">
+                <h4 data-en="Newsletter" data-ar="القائمة البريدية">Newsletter</h4>
+                <p data-en="Get insights on our latest projects and openings."
+                   data-ar="اشترك ليصلك جديد مشاريعنا والفرص الوظيفية.">
+                </p>
+                <form class="newsletter" onsubmit="event.preventDefault(); this.querySelector('input').value=''; this.querySelector('button').innerHTML='<i class=\'fa-solid fa-check\'></i>';">
+                    <input type="email" required placeholder="email@domain.com" data-ph-en="email@domain.com" data-ph-ar="البريد الإلكتروني" />
+                    <button type="submit" aria-label="Subscribe"><i class="fa-solid fa-paper-plane"></i></button>
+                </form>
+
+                <!-- Placeholder map -->
+                <div class="map">
+                    <iframe loading="lazy" title="map"
+                            src="https://maps.google.com/maps?q=riyadh&t=&z=11&ie=UTF8&iwloc=&output=embed">
+                    </iframe>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer__bottom">
+            <div class="container footer__bottom-inner">
+                <p>© <span id="year"></span> <span data-en="Al-Bunyan Holding. All rights reserved." data-ar="البنيان القابضة. جميع الحقوق محفوظة.">Al-Bunyan Holding. All rights reserved.</span></p>
+                <p>
+                    <a href="#" data-en="Privacy" data-ar="الخصوصية">Privacy</a> ·
+                    <a href="#" data-en="Terms" data-ar="الشروط">Terms</a>
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ============================================================
+         FLOATING ACTIONS: Scroll-to-top + WhatsApp
+    ============================================================ -->
+    <a href="#home" class="to-top" id="toTop" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></a>
+    <a href="https://wa.me/966570921284" target="_blank" rel="noopener" class="whatsapp" aria-label="WhatsApp">
+        <i class="fa-brands fa-whatsapp"></i>
+    </a>
+
+    <!-- Script -->
+    <script src="script.js"></script>
+</body>
+</html>
